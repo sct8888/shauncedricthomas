@@ -106,3 +106,4 @@
     .milestone-with-photo .milestone-content,
     .milestone-with-photo .milestone-photo { grid-column: 1; }
   }
+  .milestone-highlight-link { display: inline-block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
